@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>الحرف ب المفتوح</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <!-- شاشة البداية -->
+    <section class="start-screen" id="startScreen" aria-label="شاشة البداية">
+      <h1 class="title">الحرف ب المفتوح</h1>
+      <button class="start-btn" id="startBtn">ابدأ</button>
+    </section>
+
+    <!-- فيديو فريد الصغير يمين الشاشة -->
+    <video class="fareed-mini" id="fareedMini" preload="auto" muted>
+      <source src="https://raw.githubusercontent.com/rubyahmadgh-creator/charecter-faried/main/fareed%20speek%202.mp4" type="video/mp4" />
+      متصفحك لا يدعم الفيديو.
+    </video>
+
+    <!-- ساحة اللعب -->
+    <section class="playfield" id="playfield" aria-label="ساحة اللعب"></section>
+
+    <!-- مكافأة النهاية -->
+    <section class="reward-overlay" id="reward" aria-label="المكافأة">
+      <video class="fareed-big" id="fareedBig" preload="auto">
+        <source src="https://raw.githubusercontent.com/rubyahmadgh-creator/naqes/main/fareed%20clab.mp4" type="video/mp4" />
+        
+      </video>
+      <div class="stars" id="stars"></div>
+    </section>
+
+    <!-- مؤثرات الصوت -->
+    <audio id="voiceBuu" preload="auto">
+      <source src="https://raw.githubusercontent.com/rubyahmadgh-creator/free/main/Buu.mp3" type="audio/mpeg" />
+    </audio>
+    <audio id="clap" preload="auto">
+      <source src="https://raw.githubusercontent.com/rubyahmadgh-creator/naqes/main/clab.mp3" type="audio/mpeg" />
+    </audio>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
